@@ -43,3 +43,7 @@ footer { background:var(--black); color:#fff; border-top:6px solid var(--green);
 .afz img { width:200px; height:auto; }
 .afz > div { flex:1 1 260px; }
 .afz a { color:var(--green); text-decoration:underline; }
+
+/* お知らせの改行と画像 */
+#posts p { white-space: pre-line; }
+#posts img { display:block; width:100%; max-width:360px; height:auto; margin-top:12px; border:1px solid var(--line); }
