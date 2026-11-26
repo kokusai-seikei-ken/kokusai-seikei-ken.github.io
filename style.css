@@ -1,0 +1,45 @@
+:root { --black:#151515; --green:#007a3d; --red:#ce1126; --bg:#fff; --text:#151515; --line:#ddd; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--text); line-height:1.8;
+  font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;
+  padding:16px 24px; border-bottom:1px solid var(--line); }
+a { color:var(--black); text-decoration:none; }
+.brand { font-weight:700; }
+nav { display:flex; flex-wrap:wrap; gap:16px; font-size:.9rem; }
+nav a:hover { text-decoration:underline; }
+section { max-width:760px; margin:0 auto; padding:48px 24px; }
+.hero { padding-top:80px; padding-bottom:64px; }
+h1, h2 { color:var(--black); font-family:"Hiragino Mincho ProN","Yu Mincho",serif; }
+h1 { font-size:clamp(2rem,7vw,3.2rem); line-height:1.4; margin:0 0 16px; }
+h2 { border-bottom:2px solid var(--black); padding-bottom:8px; }
+h3 { margin:4px 0; font-size:1.05rem; }
+.points { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+.points article { background:#fff; border-top:3px solid var(--red); padding:16px 20px; }
+#posts { list-style:none; padding:0; }
+#posts li { padding:16px 0; border-bottom:1px solid var(--line); }
+#posts p { margin:4px 0 0; }
+.meta { display:flex; gap:12px; font-size:.85rem; align-items:center; }
+.tag { background:var(--black); color:#fff; padding:0 8px; border-radius:3px; }
+dl { display:grid; grid-template-columns:6em 1fr; gap:12px; }
+dt { font-weight:700; }
+dd { margin:0; }
+footer { text-align:center; padding:24px; font-size:.8rem; border-top:1px solid var(--line); }
+
+/* パレスチナカラー(黒・白・緑・赤) */
+header { background:var(--black); border-bottom:0; }
+header a { color:#fff; }
+header::after { content:""; flex-basis:100%; height:6px; margin:8px -24px -16px;
+  background:linear-gradient(90deg, var(--green) 50%, var(--red) 50%); }
+h2 { border-bottom-color:var(--green); }
+.hero h1 { border-left:8px solid var(--red); padding-left:16px; }
+.points article { background:#f5f5f3; }
+.points article:first-child { border-top-color:var(--green); }
+.tag { background:var(--green); }
+footer { background:var(--black); color:#fff; border-top:6px solid var(--green); }
+
+.afz { display:flex; flex-wrap:wrap; gap:24px; align-items:center; }
+.afz img { width:200px; height:auto; }
+.afz > div { flex:1 1 260px; }
+.afz a { color:var(--green); text-decoration:underline; }
