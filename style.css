@@ -47,3 +47,9 @@ footer { background:var(--black); color:#fff; border-top:6px solid var(--green);
 /* お知らせの改行と画像 */
 #posts p { white-space: pre-line; }
 #posts img { display:block; width:100%; max-width:360px; height:auto; margin-top:12px; border:1px solid var(--line); }
+
+/* 連絡先・SNSのリンク */
+#access a { color:var(--green); text-decoration:underline; overflow-wrap:anywhere; }
+.footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-bottom:8px; font-size:.9rem; }
+footer a { color:#fff; text-decoration:underline; }
+footer p { margin:0; }
