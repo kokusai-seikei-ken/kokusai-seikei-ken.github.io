@@ -8,7 +8,7 @@ const posts = [
     type: "活動報告",
     title: "会員の先生が「戦争と歯科医」についてご報告なさいました",
     body: "第104回 草の根歯科勉強会での報告です。戦時中の歯科医が置かれた状況と、いま進む「有事の医療」体制について学びました。",
-    link: "2026-12-06-104-sensou-to-shikai.html"
+    link: "reports/2026-12-06-104-sensou-to-shikai.html"
   },
   {
     date: "2026-11-26",
