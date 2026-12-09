@@ -31,5 +31,10 @@ function add(parent, tag, text, className) {
       link.appendChild(img);
       li.appendChild(link);
     }
+        // 詳細ページがあればリンクを表示
+    if (p.link) {
+      const more = add(li, "a", "詳しく読む →", "more");
+      more.href = p.link;
+    }
     list.appendChild(li);
   });
